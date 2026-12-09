@@ -1,16 +1,17 @@
-## Hi there 👋
+# Paris Kyriakos
 
-<!--
-**Paris1981/Paris1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance professional who builds the automation behind month-end close, grounded in eighteen years of accounting and reporting. Based in Athens, Greece.
 
-Here are some ideas to get you started:
+The tools I build read source systems directly, reconcile to the books before anything is posted, and log every run. In my current role they return around 2,100 hours of manual work a year, and they have been adopted by a second office.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Code written for my employer stays with my employer. The repositories here are clean reimplementations of the same ideas, with synthetic data.
+
+### Public projects
+
+- [**finance-automation-kit**](https://github.com/Paris1981/finance-automation-kit): config-driven journals that reconcile before they post. Python, SQLite, pytest.
+
+### Tools
+
+SQL · Power BI · Python · NetSuite · Claude API · Power Automate
+
+[LinkedIn](https://www.linkedin.com/in/paris-kyriakos-b1514161)
